@@ -20,14 +20,13 @@ vencedor universal: o resultado também depende do tipo de erro que o banco cons
 mais importante e do ponto de corte escolhido. O estudo é didático; não comprova
 causalidade, lucro ou que os modelos estejam prontos para uso operacional.
 
-## 2. Sugestão de abertura
+## 2. Objetivo principal
 
-> “Este trabalho usa dados históricos de campanhas de marketing de um banco português
+> Este trabalho usa dados históricos de campanhas de marketing de um banco português
 > para estudar se um registro terminou ou não em adesão a um depósito a prazo. Primeiro
 > verificamos a qualidade e o perfil dos dados. Depois treinamos dois modelos e os
 > comparamos em registros que não foram usados no ajuste. A ideia é entender o que
-> cada modelo faz e quais são suas limitações, não afirmar que uma característica
-> causa a adesão.”
+> cada modelo faz e quais são suas limitações.
 
 ## 3. O que foi analisado
 
