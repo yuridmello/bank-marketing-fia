@@ -75,7 +75,6 @@ python3 -m venv .venv
 
 Verifique que o interpretador escolhido atende ao requisito Python 3.11+. Não é necessário ativar o ambiente para usar os comandos acima.
 
-A célula **Ambiente e bibliotecas** contém um `%pip install statsmodels` que aponta para o Artifactory Michelin, mas importa `statsmodels` antes desse comando. Por isso, instale as dependências no ambiente escolhido antes de executar o notebook.
 
 ## Execução
 
